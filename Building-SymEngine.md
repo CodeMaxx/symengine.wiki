@@ -4,7 +4,7 @@ Install prerequisites.
 
 ###Linux
 
-#### Using gcc
+#### Using gcc (Recommended)
 For Debian based systems (Ubuntu etc.):
 
     apt-get install cmake libgmp-dev g++
@@ -50,7 +50,7 @@ To install do
 
 ### OS X
 
-#### With clang
+#### With clang (Recommended)
 
 With homebrew
 
