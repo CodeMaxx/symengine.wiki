@@ -17,7 +17,7 @@ Other systems
 
 - g++ v4.6 or above
 - CMake v2.8 or above
-- GMP 5.0 or above with C++11 bindings
+- GMP 5.0 or above with C++ bindings
 
 To install do
 
@@ -30,7 +30,7 @@ Prerequisites
 
 - clang v3.4 or above
 - CMake v2.8 or above
-- GMP 5.0 or above with C++11 bindings
+- GMP 5.0 or above with C++ bindings
 
 To install do
 
@@ -60,7 +60,7 @@ Without homebrew
 
 - clang v3.4 or above
 - CMake v2.8 or above
-- GMP 5.0 or above with C++11 bindings
+- GMP 5.0 or above with C++ bindings
 
 To install do
 
@@ -75,7 +75,7 @@ Prerequisites
 
 - g++ v4.8 or above
 - CMake v2.8 or above
-- GMP 5.0 or above with C++11 bindings
+- GMP 5.0 or above with C++ bindings
 
 To install do
 
@@ -92,7 +92,8 @@ Follow above instructions and compile GMP v5.0 or above with C++ support (Until 
 
 Add `mingw-get` to `PATH` and then
 
-     mingw-get install mingw32-make mingw32-gmp
+     mingw-get install mingw32-make
+     mingw-get install mingw32-gmp
 
 Install CMake v2.8 or above and put `cmake.exe` to `PATH`
 
