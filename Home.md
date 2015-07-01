@@ -1,3 +1,6 @@
 Welcome to the symengine wiki!
 
 * [Building SymEngine](https://github.com/sympy/symengine/wiki/Building-SymEngine)
+* [Optimizing expand2b](https://github.com/sympy/symengine/wiki/Optimizing-expand2b)
+
+List of all the pages in this wiki [here](https://github.com/sympy/symengine/wiki/_pages).
