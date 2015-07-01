@@ -26,15 +26,7 @@ To install do
 
 #### Using clang
 
-For Debian based systems (Ubuntu etc.):
-
-    apt-get install cmake libgmp-dev clang
-
-For RPM based systems (Fedora etc.):
-
-    yum install cmake gmp-devel clang
-
-Other systems
+Prerequisites
 
 - clang v3.4 or above
 - CMake v2.8 or above
@@ -79,9 +71,11 @@ To install do
 
 ##### OS X 10.8 or below
 
-With homebrew
+Prerequisites
 
-    brew install gcc-4.8 cmake gmp
+- g++ v4.8 or above
+- CMake v2.8 or above
+- GMP 5.0 or above with C++11 bindings
 
 To install do
 
