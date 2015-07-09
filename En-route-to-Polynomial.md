@@ -8,7 +8,7 @@ Inputs received from [Ondřej Čertík](https://github.com/certik) and [Francesc
 * Sumith started work on `UnivariatePolynomial` class, got merged eventually. <br/>
   **Remarks** <br/>
   * Uses `std::map` instead of `std::unordered_map` (or even `piranha::hash_set`) which is why it is slow. <br/>
-  * Supports only univariate polynomial, can be deprecated on multivariate is implemented. <br/>
+  * Supports only univariate polynomial, can be deprecated once multivariate is implemented. <br/>
   * `mul_poly` uses a very naive algorithm so does `eval` and `eval_bit` <br/>
 * Decided to work on the `poly_mul` already present in rings.cpp ([here](https://github.com/sympy/symengine/blob/b965b57ddc1dbdeffca62ebe25f1f5b6faca2af0/symengine/rings.cpp#L63)), try to speed up [expand2b](https://github.com/sympy/symengine/blob/master/benchmarks/expand2b.cpp). Once we hit the speed in lower level, then wrap into a `Polynomial` class. <br/>
   **Todos to reach there were:** <br/>
@@ -16,12 +16,12 @@ Inputs received from [Ondřej Čertík](https://github.com/certik) and [Francesc
   * Pack exponents of the polynomial instead of using a vector for them. <br/>
 * To begin, `expand2b` averaged `94.6ms` at start, I'll refer to the benchmark results in my machine so that you get an idea of speedups and slowdowns. <br/> 
 * Before packing we used `vector` of exponents to `mpz_class` `unordered_map`, one more option instead of vector was `valarray`, but didn't lead anywhere, instead brought slowdown. `expand2b` averaged around `112ms.` There were very few instances were the syntactic sugar came handy. We are assuming that bottleneck is in memory allocation time, valarray will probably not bring much over vector. <br/>
-* We used `piranha::integer` instead of `mpz_class` which brought speedup but not at all close to Piranha. Hence we moved from using container `std::unordered_map` to `piranha::hash_set`
+* We used `piranha::integer` instead of `mpz_class` which brought speedup but not at all close to Piranha. Hence we moved from using container `std::unordered_map` to `piranha::hash_set` too <br/>
   **Following were the problems faced and how they were resolved** <br/>
   * As `piranha::hash_set` is syntactically similar to `std::unordered_set`, each element is a pair. Here, we were unable to use `std::pair` because of immutability. Hence, `m_pair` was written. <br/>
   * We noticed that sparsity of `hash_set` was less, this was a real slowdown. Due to the fact of `power of two` packing of exponents were used, hence the hashing was not good and poor sparsity. Then we decided to use Piranha's packing `piranha::encode`. This uses packing by `primes`. Two advantages; one, `negative` exponents can also be packed, two, sparsity improved, hence speed. This is when we decided to hard-depend on Piranha for the Polynomial module. <br/>
   * Once both `piranha::integer` and `piranha::hash_set` were used the speed came down to `23ms`, that is 4X from the initial `94ms`. But we were still far from Piranha's `13.5ms`. <br/>
-  * After investigating we realised that `DNDEBUG` was not passed as a compiler flag leading to `Debug` build of Piranha, once this was fixed, we reached an average of `14.3ms`. Yay :smile: <br/>
+  * After investigating we realised that `DNDEBUG` was not passed as a compiler flag leading to `Debug` build of Piranha, once this was fixed, we reached an average of `14.3ms`. Yay <br/>
 * One problem still remained. It was noticed after all of this was done `expand2b` now showed averages of `114ms`, a slowdown. So was `expand2`. Using `git bisect` this was cornered to include of `piranha.hpp` header. The problem being this inclusion included `thread_pool` header of Piranha, which declared a global thread variable, which turned off some compiler optimizations. But this is not necessary for us as we use only single threaded functions. This was resolved by amending Piranha, the class `thread_pool` was templatized i.e. replaced `class thread_pool: private detail::thread_pool_base<>` with `template <typename = void> class thread_pool_: private detail::thread_pool_base<>`. <br/>
 
 All the speed reports of benchmarks can be found [here](https://github.com/sympy/symengine/wiki/Optimizing-expand2b). <br/>
