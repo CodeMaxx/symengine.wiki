@@ -1,6 +1,7 @@
 Welcome to the SymEngine wiki!
 
 * [Building SymEngine](https://github.com/sympy/symengine/wiki/Building-SymEngine)
+* [Compiler Support](https://github.com/sympy/symengine/wiki/Compiler-Support)
 * [Optimizing expand2b](https://github.com/sympy/symengine/wiki/Optimizing-expand2b)
 * [En route to Polynomial](https://github.com/sympy/symengine/wiki/En-route-to-Polynomial)
 
