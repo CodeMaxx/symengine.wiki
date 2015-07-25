@@ -4,15 +4,22 @@ All compilers listed in this section compile SymEngine in both Debug/Release mod
 
 ## MSVC
 
-AppVeyor tests MSVC 15 with every commit.
+AppVeyor tests the following compilers and platforms with every commit:
+
+* MSVC 15 on Windows
 
 ## GCC
 
-Travis tests gcc on Linux and OS X with every commit.
+Travis tests the following compilers and platforms with every commit:
+
+* gcc 4.6.3 on Linux
 
 ## Clang
 
-Travis tests clang on Linux and OS X with every commit.
+Travis tests the following compilers and platforms with every commit:
+
+* Clang 3.4 on Linux
+* Apple LLVM version 6.0 (clang-600.0.54) (based on LLVM 3.5svn) on OS X
 
 ## Intel
 
