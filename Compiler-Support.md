@@ -14,6 +14,10 @@ Travis tests the following compilers and platforms with every commit:
 
 * gcc 4.6.3 on Linux
 
+AppVeyor tests with ever commit:
+
+* gcc 4.8.1 on Windows (mingw)
+
 ## Clang
 
 Travis tests the following compilers and platforms with every commit:
