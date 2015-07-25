@@ -30,3 +30,11 @@ Tested manually.
 | [6e154afa9a9000984ded6ba0d851a6c72ffd9277](https://github.com/sympy/symengine/commit/6e154afa9a9000984ded6ba0d851a6c72ffd9277)      | 15.0.3 | Pass |
 
 Status "Pass": Compiles in both Debug/Release modes and all tests pass.
+
+# Secondary Compilers
+
+These compilers are only tested from time to time. They should at least build the main library (`libsymengine.so`).
+
+| Git Commit        | Compiler           | Status  |
+| ------------- |:-------------:| -----:|
+| [6e154afa9a9000984ded6ba0d851a6c72ffd9277](https://github.com/sympy/symengine/commit/6e154afa9a9000984ded6ba0d851a6c72ffd9277)      | PGI 14.7.0 | Builds the main library with [this](https://gist.github.com/certik/bb572533c6a2e663d5af) patch |
