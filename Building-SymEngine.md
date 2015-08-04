@@ -108,4 +108,9 @@ Login into [SageMath Cloud](https://cloud.sagemath.com/), then:
 ```
 wget http://files.sagemath.org/linux/64bit/sage-6.8-x86_64-Linux-Ubuntu_15.04_64_bit.tar.lrz
 lrzuntar sage-6.8-x86_64-Linux-Ubuntu_15.04_64_bit.tar.lrz
+cd sage-6.8-x86_64-Linux
+wget https://github.com/isuruf/symengine-dependencies/raw/spkgs/cmake-3.2.3.spkg
+wget https://github.com/isuruf/symengine-dependencies/raw/spkgs/symengine-0.1.spkg
+./sage -i cmake-3.2.3.spkg
+./sage -i symengine-0.1.spkg
 ```
