@@ -102,3 +102,10 @@ To install do
      cmake -G "MinGW Makefiles" -DCOMMON_DIR=C:\MinGW -DBUILD_BENCHMARKS=no .
      mingw32-make
 
+### Installing into Sage
+
+Login into [SageMath Cloud](https://cloud.sagemath.com/), then:
+```
+wget http://files.sagemath.org/linux/64bit/sage-6.8-x86_64-Linux-Ubuntu_15.04_64_bit.tar.lrz
+lrzuntar sage-6.8-x86_64-Linux-Ubuntu_15.04_64_bit.tar.lrz
+```
