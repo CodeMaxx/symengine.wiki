@@ -114,3 +114,18 @@ wget https://github.com/isuruf/symengine-dependencies/raw/spkgs/symengine-0.1.sp
 ./sage -i cmake-3.2.3.spkg
 ./sage -i symengine-0.1.spkg
 ```
+You can try it out as follows:
+```
+$ ./sage
+┌────────────────────────────────────────────────────────────────────┐
+│ SageMath Version 6.8, Release Date: 2015-07-26                     │
+│ Type "notebook()" for the browser-based notebook interface.        │
+│ Type "help()" for help.                                            │
+└────────────────────────────────────────────────────────────────────┘
+sage: import symengine as se
+sage: se.var("x y z")
+(x, y, z)
+sage: e = (x**y+y**z+z**x+1)**15
+sage: f = e*(e+1)
+sage: g = f.expand()
+```
