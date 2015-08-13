@@ -88,7 +88,7 @@ Follow above instructions and compile GMP v5.0 or above with C++ support (Until 
 
 ### Windows
 
-#### With MinGW (Not supported yet)
+#### With MinGW
 
 Add `mingw-get` to `PATH` and then
 
@@ -100,6 +100,15 @@ Install CMake v2.8 or above and put `cmake.exe` to `PATH`
 To install do
 
      cmake -G "MinGW Makefiles" -DCOMMON_DIR=C:\MinGW -DBUILD_BENCHMARKS=no .
+     mingw32-make
+
+#### With MinGW-w64
+
+Compile gmp with MinGW-w64 and MSYS. Install CMake v2.8 or above and put `cmake.exe` to `PATH`
+
+To install do
+
+     cmake -G "MinGW Makefiles" -DWITH_MINGW_W64=yes -DCOMMON_DIR=C:\MinGW -DBUILD_BENCHMARKS=no .
      mingw32-make
 
 ### Installing into Sage
