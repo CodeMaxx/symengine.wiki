@@ -27,7 +27,7 @@ More options are [here](https://github.com/sympy/symengine/blob/master/cmake/Sym
 
 ### Non CMake projects
 
-You can get the include flags and link flags needed for SymEngine using command line CMake.
+You can get the include flags and link flags needed for SymEngine using the command line CMake.
 
 ```
 compile_flags=`cmake --find-package -DNAME=SymEngine -DCOMPILER_ID=GNU -DLANGUAGE=CXX -DMODE=COMPILE`
