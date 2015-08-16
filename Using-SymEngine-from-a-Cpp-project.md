@@ -2,20 +2,20 @@
 
 To use SymEngine from another CMake project include the following in your`CMakeLists.txt` file
 
-    find_package(SymEngine CONFIG)
+    find_package(SymEngine 0.1.0 CONFIG)
 
 You can give the path to the SymEngine installation directory if it was installed to a non standard location by,
 
-    find_package(SymEngine CONFIG PATHS /path/to/install/dir/lib/cmake/symengine)
+    find_package(SymEngine 0.1.0 CONFIG PATHS /path/to/install/dir/lib/cmake/symengine)
 
 Alternatively, you can give the path to the build directory.
 
-    find_package(SymEngine CONFIG PATHS /path/to/build/dir)
+    find_package(SymEngine 0.1.0 CONFIG PATHS /path/to/build/dir)
 
 An example project would be,
 ```
 cmake_minimum_required(VERSION 2.8)
-find_package(symengine CONFIG)
+find_package(symengine 0.1.0 CONFIG)
 set(CMAKE_CXX_FLAGS_RELEASE ${CMAKE_CXX_FLAGS_RELEASE} "-std=c++0x")
 
 include_directories(${SYMENGINE_INCLUDE_DIRS})
