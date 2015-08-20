@@ -10,11 +10,22 @@ The general workflow while developing Ruby wrappers is as follows
 The first two steps can be skipped if the C wrappers for that feature have already been developed and tested.
 
 ## Background
-Writing all the background knowledge here will be difficult. I strongly suggest to go through the [README.EXT](http://docs.ruby-lang.org/en/2.1.0/README_EXT.html) at least once before you proceed further. [The Definitive Guide to Ruby's C API](http://silverhammermba.github.io/emberb/c/) is also a nice place to learn from, after you have got a hang of it. Don't try to memorise the functions but rather see how the objects are handled, basically the life cycle of an object in Ruby C API.
+Writing all the background knowledge here will be difficult. I strongly suggest to go through the Chapter [Extending Ruby](http://docs.ruby-doc.com/docs/ProgrammingRuby/html/ext_ruby.html) in *Programming Ruby: The Pragmatic Programmers Guide*. Also go through, [README.EXT](http://docs.ruby-lang.org/en/2.1.0/README_EXT.html) at least once before you proceed further. [The Definitive Guide to Ruby's C API](http://silverhammermba.github.io/emberb/c/) is also a nice place to learn from, after you have got a hang of it. Don't try to memorise the functions but rather see how the objects are handled, basically the life cycle of an object in Ruby C API.
 
 ## Implementation
+The extensions are packaged as a gem. The gem and the folder structure is in the folder `symengine/ruby`. This is the gem directory. All the extensions go into the `ext/symengine` folder. Every class wrapped has a header file named as `ruby_<class_name>` (e.g. `ruby_integer.h`) and a source file `ruby_<class_name>.c` (e.g. `ruby_integer.c`).
+
+All the class and module declarations are in `symengine.h` and the the most important function, `Init_symengine()` is in `symengine.c`. It is this function where all ruby classes and their methods have been declared.
+
 We have the `SymEngine` module at the top level. And the classes are a part of it.
 
+#### Naming Conventions
+- Modules are prefixed with `m_`
+- Classes are prefixed with `c_`
+- Class methods are named as `c<class name in small>_<method_name>`, e.g. `cbasic_diff`
+
 ## Ruby C API Resources
+- [Extending Ruby](http://docs.ruby-doc.com/docs/ProgrammingRuby/html/ext_ruby.html) - [Programming Ruby: The Pragmatic Programmer's Guide](http://docs.ruby-doc.com/docs/ProgrammingRuby/html/index.html)
 - [The Definitive Guide to Ruby's C API](https://silverhammermba.github.io/emberb/c/)
 - [README.EXT](http://docs.ruby-lang.org/en/2.1.0/README_EXT.html)
+- [Gems with Extensions](http://guides.rubygems.org/gems-with-extensions/)
