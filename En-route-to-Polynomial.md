@@ -51,6 +51,8 @@ Example 6: a polynomial `2*x*y^(3/2) + y^(-1/4)` can be represented as a Polynom
 
 The exponents are signed integers (i.e. positive or negative) by default. They can be specified with the second template to `Ring` to be rational.
 
+Instead of using `ZZ`, `QQ`, `EX`, we can instead use the C++ type itself, for example `piranha::integer` instead of `ZZ`, `piranha::rational` instead of `QQ` and `SymEngine::Expression` instead of EX.
+
 ### Ring Series
 
 The ring series is implemented just like in SymPy, e.g.:
