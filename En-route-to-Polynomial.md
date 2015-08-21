@@ -43,6 +43,8 @@ Example 2: a polynomial `2/3*x*y^2 + y^4` can be represented as a Polynomial ins
 
 Example 3: a polynomial `sin(a)*2/3*x*y^2 + y^4` can be represented as a Polynomial instance with a hashtable `{(1, 2, 1): 2/3, (0, 4, 0): 1}` and a pointer to a `Ring<QQ>(x, y, sin(a))`.
 
+Example 4: a polynomial `a*x` can be represented as a Polynomial instance with a hashtable `{(1, 1): 1}` and a pointer to a `Ring<ZZ>(x, a)`.
+
 ### Ring Series
 
 The ring series is implemented just like in SymPy, e.g.:
