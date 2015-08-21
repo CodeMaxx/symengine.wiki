@@ -41,5 +41,5 @@ The ring series is implemented just like in SymPy, e.g.:
 ```
 rs_mul(const Polynomial &a, const Polynomial &b, Polynomial &c, Generator x)
 ```
-inside it calls `poly_mul` which checks that `a` and `b` has the same Ring, otherwise it raises an exception.
+inside it calls `poly_mul` which checks that `a` and `b` have the same Ring, otherwise it raises an exception.
 
