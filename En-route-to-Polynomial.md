@@ -43,7 +43,7 @@ Example 2: a polynomial `2/3*x*y^2 + y^4` can be represented as a Polynomial ins
 
 Example 3: a polynomial `sin(a)*2/3*x*y^2 + y^4` can be represented as a Polynomial instance with a hashtable `{(1, 2, 1): 2/3, (0, 4, 0): 1}` and a pointer to a `Ring<QQ>(x, y, sin(a))`.
 
-Example 4: a polynomial `a*x` can be represented as a Polynomial instance with a hashtable `{(1, 1): 1}` and a pointer to a `Ring<ZZ>(x, a)`.
+Example 4: a polynomial `a*x` can be represented as a Polynomial instance with a hashtable `{(1, 1): 1}` and a pointer to a `Ring<ZZ>(x, a)`. Another way to represent it is as `{(1): a}` with a `Ring<EX>(x)`, but that will be slower, because the general expressions EX as coefficients are slower than ZZ.
 
 Example 5: a polynomial `2*x*y^2 + y^(-4)` can be represented as a Polynomial instance with a hashtable `{(1, 2): 2, (0, -4): 1}` and a pointer to a `Ring<ZZ>(x, y)` (i.e. with generators `x` and `y`).
 
