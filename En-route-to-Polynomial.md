@@ -45,7 +45,11 @@ Example 3: a polynomial `sin(a)*2/3*x*y^2 + y^4` can be represented as a Polynom
 
 Example 4: a polynomial `a*x` can be represented as a Polynomial instance with a hashtable `{(1, 1): 1}` and a pointer to a `Ring<ZZ>(x, a)`.
 
-Example 5: a polynomial `2*x*y^(3/2) + y^(1/4)` can be represented as a Polynomial instance with a hashtable `{(1, 3/2): 2, (0, 1/4): 1}` and a pointer to a `Ring<ZZ, QQ>(x, y)`. The first template (`ZZ`) is the coefficient type, the second template is the exponents type (`QQ`).
+Example 5: a polynomial `2*x*y^2 + y^(-4)` can be represented as a Polynomial instance with a hashtable `{(1, 2): 2, (0, -4): 1}` and a pointer to a `Ring<ZZ>(x, y)` (i.e. with generators `x` and `y`).
+
+Example 6: a polynomial `2*x*y^(3/2) + y^(-1/4)` can be represented as a Polynomial instance with a hashtable `{(1, 3/2): 2, (0, -1/4): 1}` and a pointer to a `Ring<ZZ, QQ>(x, y)`. The first template (`ZZ`) is the coefficient type, the second template is the exponents type (`QQ`).
+
+The exponents are signed integers (i.e. positive or negative) by default. They can be specified with the second template to `Ring` to be rational.
 
 ### Ring Series
 
@@ -55,3 +59,8 @@ rs_mul(const Polynomial &a, const Polynomial &b, Polynomial &c, Generator x)
 ```
 inside it calls `poly_mul` which checks that `a` and `b` have the same Ring, otherwise it raises an exception.
 
+* Taylor series are polynomials with positive exponents and the ring `Ring<ZZ>`, `Ring<QQ>`, `Ring<EX>` (i.e. it depends on the coefficient types, but the exponents are always ZZ, the default).
+
+* Laurent series are polynomials with positive or negative exponents and the ring `Ring<ZZ>`, `Ring<QQ>`, `Ring<EX>` (i.e. it depends on the coefficient types, but the exponents are always ZZ, the default).
+
+* Puiseux series are polynomials with positive or negative exponents and the ring `Ring<ZZ, QQ>`, `Ring<QQ, QQ>`, `Ring<EX, QQ>` (i.e. it depends on the coefficient types, but the exponents are always QQ).
