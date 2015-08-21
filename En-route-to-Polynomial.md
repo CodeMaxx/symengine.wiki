@@ -45,6 +45,8 @@ Example 3: a polynomial `sin(a)*2/3*x*y^2 + y^4` can be represented as a Polynom
 
 Example 4: a polynomial `a*x` can be represented as a Polynomial instance with a hashtable `{(1, 1): 1}` and a pointer to a `Ring<ZZ>(x, a)`.
 
+Example 5: a polynomial `2*x*y^(3/2) + y^(1/4)` can be represented as a Polynomial instance with a hashtable `{(1, 3/2): 2, (0, 1/4): 1}` and a pointer to a `Ring<ZZ, QQ>(x, y)`. The first template (`ZZ`) is the coefficient type, the second template is the exponents type (`QQ`).
+
 ### Ring Series
 
 The ring series is implemented just like in SymPy, e.g.:
