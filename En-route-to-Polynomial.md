@@ -34,3 +34,9 @@ Good to start the wrapping of `Polynomial` class. <br/>
 ## Design
 
 There is a class `Ring<ZZ>` (integers), `Ring<QQ>` (rational) and `Ring<EX>` (any kind of SymEngine expression) for storing the coefficient type as well as generators. A `Polynomials` class then stores something like `RCP<const Ring<ZZ>>` inside it to provide the type of coefficients as well as the list of generators. `poly_mul` then checks the pointer to the `Ring` class to ensure it is the exact same instance, otherwise it raises an exception (i.e. the generators and the coefficient type must be the same, otherwise it raises an exception).
+
+The ring series is implemented just like in SymPy, e.g.:
+```
+rs_mul(const Polynomial &a, const Polynomial &b, Polynomial &c, Generator x)
+```
+inside it calls `poly_mul` which checks that `a` and `b` has the same Ring, otherwise it raises an exception.
