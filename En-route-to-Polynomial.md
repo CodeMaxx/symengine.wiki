@@ -37,7 +37,11 @@ Polynomials are like a 3D space --- one axis is dense/sparse, another axis is th
 
 There is a class `Ring<ZZ>` (integers), `Ring<QQ>` (rational) and `Ring<EX>` (any kind of SymEngine expression) for storing the coefficient type as well as generators. A `Polynomial` class then stores something like `RCP<const Ring<ZZ>>` inside it to provide the type of coefficients as well as the list of generators. `poly_mul` then checks the pointer to the `Ring` class to ensure it is the exact same instance, otherwise it raises an exception (i.e. the generators and the coefficient type must be the same, otherwise it raises an exception).
 
-Example 1: a polynomial `2*x*y^2 + y^4` can be represented as a Polynomial instance with a hashtable `{(1, 2): 2, (0, 4): 1}` and a pointer to a `Ring<ZZ>` (with generators `x` and `y`).
+Example 1: a polynomial `2*x*y^2 + y^4` can be represented as a Polynomial instance with a hashtable `{(1, 2): 2, (0, 4): 1}` and a pointer to a `Ring<ZZ>(x, y)` (i.e. with generators `x` and `y`).
+
+Example 2: a polynomial `2/3*x*y^2 + y^4` can be represented as a Polynomial instance with a hashtable `{(1, 2): 2/3, (0, 4): 1}` and a pointer to a `Ring<QQ>(x, y)`.
+
+Example 3: a polynomial `sin(a)*2/3*x*y^2 + y^4` can be represented as a Polynomial instance with a hashtable `{(1, 2, 1): 2/3, (0, 4, 0): 1}` and a pointer to a `Ring<QQ>(x, y, sin(a))`.
 
 ### Ring Series
 
