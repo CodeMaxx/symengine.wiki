@@ -40,3 +40,5 @@ The ring series is implemented just like in SymPy, e.g.:
 rs_mul(const Polynomial &a, const Polynomial &b, Polynomial &c, Generator x)
 ```
 inside it calls `poly_mul` which checks that `a` and `b` has the same Ring, otherwise it raises an exception.
+
+Polynomials are like a 3D space --- one axis is dense/sparse, another axis is the list of generators, and another axis are the coefficient type (ZZ, QQ or a polynomial, which by itself has a 3D space of options). Probably one can find an application where each of the choices will be the fastest. However, SymPy and Piranha experience seems to suggest that using sparse and non-recursive (i.e. providing the full list of generators and just use ZZ, QQ or EX) is very fast and should provide a competitive solution for most applications.
