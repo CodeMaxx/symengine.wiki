@@ -23,6 +23,7 @@ To install do
 
     cmake .
     make
+    make install
 
 #### Using clang
 
@@ -36,6 +37,7 @@ To install do
 
     CC=clang CXX=clang++ cmake .
     make
+    make install
 
 ###### Using libc++ and clang (Not supported yet)
 
@@ -47,6 +49,7 @@ To install do
 
     CXXFLAGS="-std=libc++" CC=clang CXX=clang++ cmake .
     make
+    make install
 
 ### OS X
 
@@ -66,6 +69,7 @@ To install do
 
     cmake .
     make
+    make install
 
 #### With gcc
 
@@ -109,7 +113,8 @@ Compile gmp with MinGW-w64 and MSYS. Install CMake v2.8 or above and put `cmake.
 To install do
 
      cmake -G "MinGW Makefiles" -DWITH_MINGW_W64=yes -DCOMMON_DIR=C:\MinGW -DBUILD_BENCHMARKS=no .
-     mingw32-make
+     cmake --build .
+     cmake --build . --target install
 
 ### Installing into Sage
 
