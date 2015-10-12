@@ -1,10 +1,21 @@
 ## Installation
 
-Install prerequisites.
+Install Prerequisites
+
+- CMake v2.8.5 or above
+- GMP 5.0 or above with C++ bindings
+- C++ compiler with C++0x/C++11 features
+
+How to obtain these using package managers are given below
 
 ###Linux
 
 #### Using gcc (Recommended)
+
+Install prerequisites.
+
+- g++ v4.6 or above
+
 For Debian based systems (Ubuntu etc.):
 
     apt-get install cmake libgmp-dev g++
@@ -12,12 +23,6 @@ For Debian based systems (Ubuntu etc.):
 For RPM based systems (Fedora etc.):
 
     yum install cmake gmp-devel gcc-c++
-
-Other systems
-
-- g++ v4.6 or above
-- CMake v2.8 or above
-- GMP 5.0 or above with C++ bindings
 
 To install do
 
@@ -27,11 +32,9 @@ To install do
 
 #### Using clang
 
-Prerequisites
+Install Prerequisites
 
 - clang v3.4 or above
-- CMake v2.8 or above
-- GMP 5.0 or above with C++ bindings
 
 To install do
 
@@ -55,15 +58,8 @@ To install do
 
 #### With clang (Recommended)
 
-With homebrew
-
-    brew install cmake gmp
-
-Without homebrew
-
 - clang v3.4 or above
-- CMake v2.8 or above
-- GMP 5.0 or above with C++ bindings
+
 
 To install do
 
@@ -78,19 +74,23 @@ To install do
 Prerequisites
 
 - g++ v4.8 or above
-- CMake v2.8 or above
+- CMake v2.8.5 or above
 - GMP 5.0 or above with C++ bindings
 
 To install do
 
     CC=gcc-4.8 CXX=g++-4.8 cmake .
     make
+    make install
 
 ##### OS X 10.9 or above
 
 Follow above instructions and compile GMP v5.0 or above with C++ support (Until https://github.com/sympy/symengine/issues/478 is resolved)
 
 ### Windows
+
+#### With MSVC
+
 
 #### With MinGW
 
@@ -99,12 +99,13 @@ Add `mingw-get` to `PATH` and then
      mingw-get install mingw32-make
      mingw-get install mingw32-gmp
 
-Install CMake v2.8 or above and put `cmake.exe` to `PATH`
+Install CMake v2.8.5 or above and put `cmake.exe` to `PATH`
 
 To install do
 
-     cmake -G "MinGW Makefiles" -DCOMMON_DIR=C:\MinGW -DBUILD_BENCHMARKS=no .
-     mingw32-make
+     cmake -G "MinGW Makefiles" -DCOMMON_DIR=C:\MinGW .
+     cmake --build . 
+     cmake --build . --target install 
 
 #### With MinGW-w64
 
@@ -112,7 +113,7 @@ Compile gmp with MinGW-w64 and MSYS. Install CMake v2.8 or above and put `cmake.
 
 To install do
 
-     cmake -G "MinGW Makefiles" -DWITH_MINGW_W64=yes -DCOMMON_DIR=C:\MinGW -DBUILD_BENCHMARKS=no .
+     cmake -G "MinGW Makefiles" -DCOMMON_DIR=C:\MinGW .
      cmake --build .
      cmake --build . --target install
 
