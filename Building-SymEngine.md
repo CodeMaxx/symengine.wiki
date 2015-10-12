@@ -42,19 +42,13 @@ To install do
     make
     make install
 
-###### Using libc++ and clang (Not supported yet)
-
-To install with `libc++` follow the above instructions except for GMP
-
-Install GMP with `libc++` (Only valid till https://github.com/sympy/symengine/issues/478 is resolved)
-
-To install do
-
-    CXXFLAGS="-std=libc++" CC=clang CXX=clang++ cmake .
-    make
-    make install
-
 ### OS X
+
+With homebrew
+
+    brew install cmake gmp
+
+Without homebrew
 
 #### With clang (Recommended)
 
