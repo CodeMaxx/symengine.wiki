@@ -48,8 +48,6 @@ With homebrew
 
     brew install cmake gmp
 
-Without homebrew
-
 #### With clang (Recommended)
 
 - clang v3.4 or above
