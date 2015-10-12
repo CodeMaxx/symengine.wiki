@@ -60,7 +60,6 @@ To install do
 
 - clang v3.4 or above
 
-
 To install do
 
     cmake .
@@ -74,8 +73,6 @@ To install do
 Prerequisites
 
 - g++ v4.8 or above
-- CMake v2.8.5 or above
-- GMP 5.0 or above with C++ bindings
 
 To install do
 
@@ -91,6 +88,20 @@ Follow above instructions and compile GMP v5.0 or above with C++ support (Until 
 
 #### With MSVC
 
+Prerequisites
+
+- MSVC 14 2015
+- MPIR with C++ bindings installed. Rename mpir libraries to gmp accordingly.
+
+To install do
+
+     cmake -G "Visual Studio 14 2015 Win64" -DCOMMON_DIR=/path/to/mpir/output/directory .
+     cmake --build . --config Release (or Debug)
+     cmake --build . --target install
+
+For Win32 Platform
+
+     cmake -G "Visual Studio 14 2015" -DCOMMON_DIR=/path/to/mpir/output/directory .
 
 #### With MinGW
 
@@ -98,8 +109,6 @@ Add `mingw-get` to `PATH` and then
 
      mingw-get install mingw32-make
      mingw-get install mingw32-gmp
-
-Install CMake v2.8.5 or above and put `cmake.exe` to `PATH`
 
 To install do
 
@@ -109,7 +118,7 @@ To install do
 
 #### With MinGW-w64
 
-Compile gmp with MinGW-w64 and MSYS. Install CMake v2.8 or above and put `cmake.exe` to `PATH`
+Compile gmp with MinGW-w64 and MSYS.
 
 To install do
 
