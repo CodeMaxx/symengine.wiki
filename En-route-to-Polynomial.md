@@ -66,3 +66,5 @@ inside it calls `poly_mul` which checks that `a` and `b` have the same Ring, oth
 * Laurent series are polynomials with positive or negative exponents and the ring `Ring<ZZ>`, `Ring<QQ>`, `Ring<EX>` (i.e. it depends on the coefficient types, but the exponents are always ZZ, the default).
 
 * Puiseux series are polynomials with positive or negative exponents and the ring `Ring<ZZ, QQ>`, `Ring<QQ, QQ>`, `Ring<EX, QQ>` (i.e. it depends on the coefficient types, but the exponents are always QQ).
+
+While an initial implementation can ignore series precision (the "order term", O) it is always present (infinite if not stated).
