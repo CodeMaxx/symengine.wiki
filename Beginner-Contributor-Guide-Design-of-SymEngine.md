@@ -1,4 +1,5 @@
 # Design
+(see https://github.com/symengine/symengine/blob/master/doc/design.md)
 
 Summary of our design decisions and some pointers to literature.
 
