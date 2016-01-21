@@ -14,7 +14,7 @@ How to obtain these using package managers are given below
 
 Install prerequisites.
 
-- g++ v4.6 or above
+- g++ v4.7 or above
 
 For Debian based systems (Ubuntu etc.):
 
