@@ -12,7 +12,7 @@ AppVeyor tests the following compilers and platforms with every commit:
 
 Travis tests the following compilers and platforms with every commit:
 
-* gcc 4.6.3 on Linux
+* gcc 4.7.3 on Linux
 * gcc 4.8.3 on OSX
 
 AppVeyor tests with every commit:
