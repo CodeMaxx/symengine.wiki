@@ -2,8 +2,8 @@ The first code for series expansion was a translation of SymPy ring series (the 
  * [series.h](https://github.com/symengine/symengine/blob/master/symengine/series.h) `series()` interface and generic implementation
  * [series.cpp](https://github.com/symengine/symengine/blob/master/symengine/series.cpp) Interface implementation
  * [series_piranha.h](https://github.com/symengine/symengine/blob/master/symengine/series_piranha.h), [series_piranha.cpp](https://github.com/symengine/symengine/blob/master/symengine/series.cpp) Specific implementations: `URatPSeriesPiranha` and `UPSeriesPiranha`
- * (work in progress) `URatSeriesFlint` very fast univariate implementation
- * (work in progress) heuristics in `series()` to chose between `UPSeriesPiranha` and `URatSeriesFlint` fgor optimal result/speed
+ * (work in progress, rwst) `URatSeriesFlint` very fast univariate implementation
+ * (work in progress, rwst) heuristics in `series()` to chose between `UPSeriesPiranha` and `URatSeriesFlint` fgor optimal result/speed
 
 What's immediately missing from current series IMHO:
 - more functions (`bessel`, `gamma`, `zeta`...)
