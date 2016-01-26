@@ -1,0 +1,16 @@
+The first code for series expansion was a translation of SymPy ring series (the univariate case) using Piranha polynomials with rational coefficients. This has been improved to handle symbolic constants using Piranha polynomials over `Expression`s so we have now:
+ * [series.h](https://github.com/symengine/symengine/blob/master/symengine/series.h) `series()` interface and generic implementation
+ * [series.cpp](https://github.com/symengine/symengine/blob/master/symengine/series.cpp) Interface implementation
+ * [series_piranha.h](https://github.com/symengine/symengine/blob/master/symengine/series_piranha.h), [series_piranha.cpp](https://github.com/symengine/symengine/blob/master/symengine/series.cpp) Specific implementations: `URatPSeriesPiranha` and `UPSeriesPiranha`
+ * (work in progress) `URatSeriesFlint` very fast univariate implementation
+ * (work in progress) heuristics in `series()` to chose between `UPSeriesPiranha` and `URatSeriesFlint` fgor optimal result/speed
+
+What's immediately missing from current series IMHO:
+- more functions (`bessel`, `gamma`, `zeta`...)
+- implement Taylor series starting point parameter `x0`
+- full multivariate expressions (not sure, maybe `1/(1-x-x*y)` works already?)
+Pari:
+```
+? Ser(1/(1-x-x*y)) 
+%2 = 1 + (y + 1)*x + (y^2 + 2*y + 1)*x^2 + (y^3 + 3*y^2 + 3*y + 1)*x^3 + ...
+```
