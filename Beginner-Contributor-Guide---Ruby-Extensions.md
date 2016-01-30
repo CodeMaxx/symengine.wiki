@@ -13,7 +13,7 @@ The first two steps can be skipped if the C wrappers for that feature have alrea
 Writing all the background knowledge here will be difficult. I strongly suggest to go through the Chapter [Extending Ruby](http://docs.ruby-doc.com/docs/ProgrammingRuby/html/ext_ruby.html) in *Programming Ruby: The Pragmatic Programmers Guide*. Also go through, [README.EXT](http://docs.ruby-lang.org/en/2.1.0/README_EXT.html) at least once before you proceed further. [The Definitive Guide to Ruby's C API](http://silverhammermba.github.io/emberb/c/) is also a nice place to learn from, after you have got a hang of it. Don't try to memorise the functions but rather see how the objects are handled, basically the life cycle of an object in Ruby C API.
 
 ## Implementation
-The extensions are packaged as a gem. The gem and the folder structure is in the folder `symengine/ruby`. This is the gem directory. All the extensions go into the `ext/symengine` folder. Every class wrapped has a header file named as `ruby_<class_name>` (e.g. `ruby_integer.h`) and a source file `ruby_<class_name>.c` (e.g. `ruby_integer.c`).
+The extensions are packaged as a gem. The gem and the folder structure is in the [symengine.rb](https://github.com/symengine/symengine.rb) repository. This is the gem directory. All the extensions go into the `ext/symengine` folder. Every class wrapped has a header file named as `ruby_<class_name>` (e.g. `ruby_integer.h`) and a source file `ruby_<class_name>.c` (e.g. `ruby_integer.c`).
 
 All the class and module declarations are in `symengine.h` and the the most important function, `Init_symengine()` is in `symengine.c`. It is this function where all ruby classes and their methods have been declared.
 
