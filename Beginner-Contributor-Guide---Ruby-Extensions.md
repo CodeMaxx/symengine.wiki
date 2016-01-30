@@ -2,10 +2,10 @@
 To participate in developing ruby wrappers, you need to know basic C (for the c wrappers and Ruby C API) and basic Ruby (for writing the tests). You can also contribute if you don't have the knowledge of Ruby or Ruby C API. You should have a look at the [*Beginner Contributor Guide for C wrappers*](https://github.com/sympy/symengine/wiki/Beginner-Contributor-Guide---C-Wrappers). We don't expect you to know the Ruby C API, for that you can always refer to the set of [resources](#ruby-c-api-resources) given below. I will explain in detail what you need to keep in mind while developing the Ruby wrappers (this will be specific to this project).
 
 The general workflow while developing Ruby wrappers is as follows
- 1. Wrap the feature/functions in C
- 1. Write the tests for the c wrappers
- 1. Write expected tests in Ruby with RSpec, specifying how do you want the feature/method to behave
- 1. Write the source for the wrappers in Ruby C API/MRI, and make the tests pass.
+ 1. Wrap the feature/functions in C (in [cwrapper.h](https://github.com/symengine/symengine/blob/master/symengine/cwrapper.h) and [cwrapper.cpp](https://github.com/symengine/symengine/blob/master/symengine/cwrapper.cpp))
+ 1. Write the tests for the c wrappers (in [test_cwrapper.c](https://github.com/symengine/symengine/blob/master/symengine/tests/cwrapper/test_cwrapper.c))
+ 1. Write expected tests in Ruby with RSpec, specifying how do you want the feature/method to behave (in [symengine.rb/spec](https://github.com/symengine/symengine.rb/tree/master/spec))
+ 1. Write the source for the wrappers in Ruby C API/MRI, and make the tests pass. (in [symengine.rb/ext/symengine](https://github.com/symengine/symengine.rb/tree/master/ext/symengine))
 
 The first two steps can be skipped if the C wrappers for that feature have already been developed and tested.
 
