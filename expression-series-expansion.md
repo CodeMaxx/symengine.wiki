@@ -12,7 +12,7 @@ In progress:
 What's immediately missing from current series IMHO:
 - more functions (`bessel`, `gamma`, `zeta`...)
 - implement Taylor series starting point parameter `x0`
-  continuation: expansion at `oo`, asymptotics with `oo`. Example:
+- continuation of previous: expansion at `oo`, asymptotics with `oo`. Example:
 ```
 >>> y = series(1 / (x+1), x, oo, 3)
 >>> str(y)
