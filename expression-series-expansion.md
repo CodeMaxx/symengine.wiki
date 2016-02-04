@@ -4,7 +4,10 @@ The first code for series expansion was a translation of SymPy ring series (the 
  * [series_visitor.h](https://github.com/symengine/symengine/blob/master/symengine/series_visitor.h) Link series to expression tree
  * [series_piranha.h](https://github.com/symengine/symengine/blob/master/symengine/series_piranha.h), [series_piranha.cpp](https://github.com/symengine/symengine/blob/master/symengine/series.cpp) Specific implementations: `URatPSeriesPiranha` and `UPSeriesPiranha`
  * `URatPSeriesFlint` very fast univariate implementation
- * (work in progress, rwst) heuristics in `series()` to chose between `UPSeriesPiranha` and `URatPSeriesFlint` for optimal result/speed
+ * heuristics in `series()` to chose between (at the moment) `UPSeriesPiranha` and `URatPSeriesFlint` for optimal result/speed
+
+In progress:
+ * Python/SymPy interface---this was first slowing down our good performance because of https://github.com/sympy/sympy/issues/10262 which should be resolved by https://github.com/sympy/sympy/pull/10513 and https://github.com/symengine/symengine.py/issues/48
 
 What's immediately missing from current series IMHO:
 - more functions (`bessel`, `gamma`, `zeta`...)
