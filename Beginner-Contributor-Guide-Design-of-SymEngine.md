@@ -110,6 +110,10 @@ For cases where you can't or don't want to bother constructing in canonical form
 
 Summary: always try to construct objects directly using their constructors and all the knowledge that you have for the given algorithm, that way things will be very fast. If you want slower but simpler code, you can use the `add()`, `mul()`, `pow()`, `rational()` functions that perform general and possibly slow canonicalization first.
 
+## Automatic Simplification
+
+See this [comment](https://github.com/symengine/symengine/pull/778#issuecomment-173947110) for the background and how to determine which simplifications should be done automatically and which should only be done when the user requests it via an explicit function call.
+
 ## Operator Overloading
 
 Ideally, we would like to be able to do:
