@@ -30,9 +30,9 @@ from sympy.old_core_api import Add
 
 4. Remove the validation and remove the SymPy's core, that is not used at this point. Tests must still pass, since we didn't change any results from the previous step.
 
-5. Remove the conversions SymPy -> SymEngine -> SymPy. Simply accept SymEngine objects and return SymEngine objects. Tests should still pass, since the conversion doesn't change any results.
+5. Remove the conversions SymPy -> SymEngine -> SymPy. Simply accept SymEngine.py objects and return SymEngine.py objects. Tests should still pass, since the conversion doesn't change any results.
 
-6. At this point, SymPy is using SymEngine, but it is calling it through an old API wrapper in `old_core_api.py`, which is just a wrapper on top of SymEngine at this point. We can then go to SymPy, take any class or function and call SymEngine directly, because `old_core_api.py` is just a wrapper, but we can just as well call SymEngine directly, the result is the same.
+6. At this point, SymPy is using SymEngine through SymEngine.py, but it is calling it through an old API wrapper in `old_core_api.py`, which is just a wrapper on top of SymEngine at this point. We can then go to SymPy, take any class or function and call SymEngine directly, because `old_core_api.py` is just a wrapper, but we can just as well call SymEngine directly, the result is the same.
 
    After this step is done, the whole of SymPy is ported on top of SymEngine.
 
