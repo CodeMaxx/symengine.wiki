@@ -24,7 +24,7 @@ from sympy.old_core_api import Add
 ```
    After this is done, the whole SymPy accesses the core through one file `old_core_api.py`.
 
-3. We port symbols from `old_core_api.py` one by one using the following approach. We take a symbol, say `Add`, and create a wrapper `Add` that has an identical interface, that is, it accepts SymPy objects, converts to SymEngine, calls SymEngine's Add, and converts the result back to SymPy. Then it validates the result by calling SymPy's Add directly and compares the final expressions --- they must be identical, otherwise it will raise an exception.
+3. We port symbols from `old_core_api.py` one by one using the following approach. We take a symbol, say `Add`, and create a wrapper `Add` that has an identical interface (the same methods and arguments), that is, each method accepts SymPy objects, converts to SymEngine, calls SymEngine's Add, and converts the result back to SymPy. Then it validates the result by calling SymPy's Add directly and compares the final expressions --- they must be identical, otherwise it will raise an exception.
 
    After this is done, the whole SymPy test suite passes, the actual work is done in SymEngine and in addition each result is validated with SymPy's core.
 
