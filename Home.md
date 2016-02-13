@@ -15,5 +15,6 @@ Thoughts on current and future development
 * [Optimizing expand2b](https://github.com/sympy/symengine/wiki/Optimizing-expand2b)
 * [En route to Polynomial](https://github.com/sympy/symengine/wiki/En-route-to-Polynomial)
 * [SymEngine memory model](https://github.com/symengine/symengine/wiki/SymEngine-memory-model)
+* [SymPy core upgrade to SymEngine](https://github.com/symengine/symengine/wiki/SymPy-core-upgrade-to-SymEngine)
 
 List of all the pages in this wiki [here](https://github.com/sympy/symengine/wiki/_pages).
