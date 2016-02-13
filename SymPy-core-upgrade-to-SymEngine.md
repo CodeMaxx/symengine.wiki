@@ -35,3 +35,9 @@ from sympy.old_core_api import Add
 6. At this point, SymPy is using SymEngine, but it is calling it through an old API wrapper in `old_core_api.py`, which is just a wrapper on top of SymEngine at this point. We can then go to SymPy, take any class or function and call SymEngine directly, because `old_core_api.py` is just a wrapper, but we can just as well call SymEngine directly, the result is the same.
 
    After this step is done, the whole of SymPy is ported on top of SymEngine.
+
+## Notes
+
+* The validation in step 3. is crucial. It ensures that our (inevitably) imperfect test suite can still be used to check that the old API implemented using SymEngine always returns the same results as SymPy core. This also checks that the caching in SymPy core works just like SymEngine, that is not cached.
+
+* We might want to have a pure Python reference implementation of the core, that way that could be the default core in SymPy, and people can then optionally switch to use SymEngine. We need to decide whether the reference implementation should use the old API, or rather the SymEngine's API. If the old API, then we need to keep the wrapper in `old_mesh_api.py` around.
