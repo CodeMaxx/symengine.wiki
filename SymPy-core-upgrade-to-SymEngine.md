@@ -40,7 +40,7 @@ from sympy.old_core_api import Add
 
 * Each step is atomic, can be tested and make sure things are working. We can port one symbol at a time. And the process ensures that all tests will pass and nothing gets broken by the upgrade.
 
-* Multiple people can help by simply sending PRs for one symbol at a time, or perhaps just one method of a class, say `Add.diff`, at a time.
+* Multiple people can help by simply sending PRs for one symbol at a time, or perhaps just one method of a class, say `Add.diff()`, at a time.
 
 * The validation in step 3. is crucial. It ensures that our (inevitably) imperfect test suite can still be used to check that the old API implemented using SymEngine always returns the same results as SymPy core. This also checks that the caching in SymPy core works just like SymEngine, that is not cached.
 
