@@ -13,7 +13,7 @@ This is the current progress on the series expansion module, based on Ralf's ide
 * Eventually we decided option 3, since that would fulfill the requirements to implement a series class without dependencies from Piranha and Flint. <br/>
 * We decided to create UnivariateExprPolynomial class that has overloaded operators +/-/* (not operator/, which we decided against since it’s not necessary) <br/>
   **Remarks** <br/>
-  * Still does not handle Expression class coefficients, but based on Isuru’s suggestion we can use std::map<short, Expression> to use as our new dict_. 
+  * Still does not handle Expression class coefficients because we use an RCP of UnivariatePolynomial, but based on Isuru’s suggestion we may need to create a new class that can use std::map<short, Expression> as our new dict_. 
 
 ## Multivariate Series
 * Our current goal WRT to this branch is to get the MultivariatePolynomial object to compile. Once this occurs, we will write functions for performing addition, subtraction, negation, and multiplication, probably using the naive algorithms at first. After this we will write testers and benchmarks against which to compare future improvements.
