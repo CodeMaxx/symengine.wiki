@@ -26,4 +26,6 @@ Pari:
 ? Ser(1/(1-x-x*y)) 
 %2 = 1 + (y + 1)*x + (y^2 + 2*y + 1)*x^2 + (y^3 + 3*y^2 + 3*y + 1)*x^3 + ...
 ```
-- SymEngine implementation of `UPSeriesPiranha` with no additional dependencies. (Modify `series_generic.h` to fit into `series.h` model)
+- SymEngine implementation of `UPSeriesPiranha` with no additional dependencies. (Modify `series_generic.h` to fit into `series.h` model) 
+
+  NOTE : currently being handled [here](https://github.com/symengine/symengine/wiki/UC-Davis-Series-Expansion-project)
