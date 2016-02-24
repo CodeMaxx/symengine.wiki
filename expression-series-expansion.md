@@ -11,6 +11,7 @@ In progress:
 
 What's immediately missing from current series IMHO:
 - more functions (`bessel`, `gamma`, `zeta`...)
+  
   NOTE : This is handled by #813, but poles need to be special cased and handled like gamma.
 - implement Taylor series starting point parameter `x0` 
 - continuation of previous: expansion at `oo`, asymptotics with `oo`. Example:
