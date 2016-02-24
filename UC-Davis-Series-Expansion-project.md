@@ -1,4 +1,5 @@
-Team Members: Charles Chen, Iris Lui, Matthew Luszczak, James Stojic
+Team Members: [Charles Chen](https://github.com/chenchfort), [Iris Lui](https://github.com/irislq), [Matthew Luszczak](https://github.com/myluszczak), [James Stojic](https://github.com/StoicBronco) <br/>
+Inputs received from [Ondřej Čertík](https://github.com/certik) and [Isuru Fernando](https://github.com/isuruf)
 
 This is the current progress on the series expansion module, based on Ralf's ideas on [expression series expansion](https://github.com/symengine/symengine/wiki/expression-series-expansion). We are currently working on SymEngine implementation of UPSeriesPiranha with no additional dependencies (to modify series_generic.h to fit into series.h model). To do this, we decided to split into two teams to work on a univariate series implementation (Charles and Iris) and for a multivariate series implementation (Matthew and James). Because this is a senior design project, we also heavily document our plans, meetings and decisions [here](https://drive.google.com/open?id=0BwGTuKSjrBq-M3JoZmxKclJIUFU).
 
