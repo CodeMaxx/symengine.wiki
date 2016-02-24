@@ -17,3 +17,4 @@ This is the current progress on the series expansion module, based on Ralf's ide
 
 ## Multivariate Series
 * Our current goal WRT to this branch is to get the MultivariatePolynomial object to compile. Once this occurs, we will write functions for performing addition, subtraction, negation, and multiplication, probably using the naive algorithms at first. After this we will write testers and benchmarks against which to compare future improvements.
+* Once we have a working MultivariablePolynomial object, we will create a multivariate series object.
