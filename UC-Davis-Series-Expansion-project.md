@@ -24,5 +24,6 @@ This is the current progress on the series expansion module, based on Ralf's ide
   * A problem we have right now is with `eval_bit`, and how to implement it now that the coefficients can be integers or symbols.
 
 ## Multivariate Series
-* Our current goal WRT to this branch is to get the `MultivariatePolynomial` object to compile. Once this occurs, we will write functions for performing addition, subtraction, negation, and multiplication, probably using the naive algorithms at first. After this we will write testers and benchmarks against which to compare future improvements.
-* Once we have a working `MultivariablePolynomial` object, we will create a multivariate series object.
+Currently, we have created a MultivariatePolynomial object that can represent multivariable polynomials with integer coefficients, and have written functions for addition, negation, subtraction, and multiplication.  This Monday and Tuesday, James and I intend to write functions for the Precedence and StrPrinter classes to allow StrPrinter visitors to handle MultivariatePolynomials and to provide functions for adding, multiplying, or subtracting a MultivariatePolynomial and a UnivariatePolynomial, or two UnivariatePolynomials in different variables.  
+
+After we’re satisfied with MultivariatePolynomial we’ll create a class that can store polynomials with arbitrary coefficients.  We’ll probably do this by implementing a polynomial object whose dictionary is an unordered_map from a vector of unsigned ints to a RCP to SymEngine::Expression.  We’ll then use that polynomial to make a series object.  The current SeriesBase object looks like it assumes that the series is in a single variable, so we may have to make another SeriesBase type object.
