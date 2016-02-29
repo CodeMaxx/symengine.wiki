@@ -16,7 +16,7 @@ I am a first year B.Tech. undergraduate at [Indian Institute of Technology, Bomb
 #Programming Details
 
 ##Platform and Text Editor Used
-I use both Mac OS X and Ubuntu 14.04 LTS as my work machines. I use Sublime Text 3 as my primary text editor because of its functionality, user-friendly nature and the useful packages which can be installed on it.I have been using git and Github since quite some time and I am well acquainted with how to use them for version control.
+I use both **Mac OS X** and **Ubuntu 14.04 LTS** as my work machines. I use **Sublime Text 3** as my primary text editor because of its functionality, user-friendly nature and the useful packages which can be installed on it.I have been using git and Github since quite some time and I am well acquainted with how to use them for version control.
 
 ##Programming Experience
 I have been using C and C++ since the past one year and python since past 4 months. Apart from these I also do web programming so I have used Javascript,PHP with SQL for databases.I contribute to mozilla's open source project 'wptview' which is a web app for displaying results of web-platform-tests.While working with SymEngine I also learn about 'cmake' and 'CMake files' - how to create them and how they function to create 'Makefiles'.
