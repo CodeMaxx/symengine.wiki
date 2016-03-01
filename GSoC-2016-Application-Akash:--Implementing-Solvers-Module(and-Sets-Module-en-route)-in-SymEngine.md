@@ -6,7 +6,7 @@
 **University**: [Indian Institute of Technology, Bombay](http://www.iitb.ac.in)<br/>
 **Email**: akash.trehan123@gmail.com<br/>
 **Github**: [CodeMaxx](https://github.com/CodeMaxx)<br/>
-**Other Contact Methods**: Google Hangouts
+**Other Contact Methods**: Google Hangouts, Gitter Chat<br>
 **Blog**: TODO<br/>
 **Time-zone**: UTC+5:30
 
