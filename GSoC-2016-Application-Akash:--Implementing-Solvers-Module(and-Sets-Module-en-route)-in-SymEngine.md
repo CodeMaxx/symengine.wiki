@@ -7,7 +7,7 @@
 **Email**: akash.trehan123@gmail.com<br/>
 **Github**: [CodeMaxx](https://github.com/CodeMaxx)<br/>
 **Other Contact Methods**: Google Hangouts, Gitter Chat<br>
-**Blog**: TODO<br/>
+**Blog**: [codemaxx.github.io](codemaxx.github.io) (TODO)<br/>
 **Time-zone**: UTC+5:30
 
 ##Personal background
@@ -94,3 +94,17 @@ Also since I've worked with SymEngine, I've got comfortable with its code.
 This project has not been tried before in SymEngine, so I will be starting these modules. SymPy on the other hand has a very robust and flexible Sets module and a partially developed Solvers module. These would act as a good reference since these are very well documented.[[1](http://docs.sympy.org/latest/modules/solvers/solvers.html)][[2](http://docs.sympy.org/latest/modules/sets.html)]
 
 For polynomial factorisation there are well written wiki pages on [Polynomial Factorisation](https://en.wikipedia.org/wiki/Polynomial_factorization), [Berlekamp's algorithm](https://en.wikipedia.org/wiki/Berlekamp%27s_algorithm) and [Cantor-Zassenhaus algorithm](https://en.wikipedia.org/wiki/Cantor-Zassenhaus_algorithm).
+
+##Time during and after Summers
+
+I have no other commitments this summer. So I'll be able to give a full 50 hours or more per week. 
+
+My summer break starts from 30th April so I can start working full time from that day on. I'll not be taking any vacations. 
+
+My classes start around mid-July. That might reduce the time given during weekdays but I'll try to compensate on weekends.
+
+I'll continue to contribute to the project after Summer of Code although I'll not be able to work full time.
+
+##Timeline
+
+TODO
